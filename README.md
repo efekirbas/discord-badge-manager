@@ -37,7 +37,7 @@ A modern, secure application (Web & Desktop) that lets you easily manage your Di
 You can use this application in two ways: **Web Browser** or **Desktop App**.
 
 ### Method 1: Web Browser (No Download Required)
-1.  Open the [discord-badge-manager](https://efekrbas.github.io/discord-badge-manager/)
+1.  Open the [discord-badge-manager](https://efekirbas.github.io/discord-badge-manager/)
 2.  Enter your **Discord Token** in the input field. ([**Watch this video**](https://youtu.be/rcwWex7aqTo) if you don't know how to get token)
 3. Select the **HypeSquad Badge** you want (Bravery, Brilliance, or Balance).
 4. Click the **"Add Badge"** button.
@@ -45,7 +45,7 @@ You can use this application in two ways: **Web Browser** or **Desktop App**.
 ### Method 2: Desktop Application (Windows) - *Recommended*
 With the Desktop app, you don't need to manually find your token! You can simply click **"Login with Discord"**.
 
-1. Go to the **[Latest Release](https://github.com/efekrbas/discord-badge-manager/releases/latest)** page of this repository.
+1. Go to the **[Latest Release](https://github.com/efeikrbas/discord-badge-manager/releases/latest)** page of this repository.
 2. Download **`Discord.Badge.Manager.Setup.1.0.11.exe`** to install the app on your PC.
 3. Launch the application and click **Login with Discord**.
 
